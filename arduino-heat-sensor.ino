@@ -581,6 +581,13 @@ class OLEDWrapper {
       s.concat(" F");
       displayAtXY(s, 1, 0, Y_OFFSET);
     }
+    void setDrawColor(int color) {
+      currentColor = color;
+    }
+    void drawLine(int x0, int y0, int x1, int y1) {
+      // Rotate not happening automatically?
+      display_.drawLine(y0, x0, y1, x1, currentColor);
+    }
 };
 #endif
 OLEDWrapper oledWrapper;
@@ -748,6 +755,144 @@ class ButtonHandler {
 };
 ButtonHandler buttonHandler;
 
+#include <vector>
+#include <cmath>
+#include <tuple>
+class Spinner {
+  private:
+    int middleX = oledWrapper.getWidth() / 2;
+    int middleY = oledWrapper.getHeight() / 2;
+    int lineLength = min(middleX, middleY);
+    int color = COLOR_WHITE;
+    int deg = 0;
+    unsigned long msWhenOn = 0;
+    unsigned long baseline = 0;
+    unsigned long lastShift = 0;
+    int incrementDegrees = 1;
+    unsigned long lastDisplayTime = 0;
+    const unsigned long DISPLAY_INTERVAL = 200; // milliseconds
+  public:
+    Spinner(int incrementDegrees) {
+      this->incrementDegrees = incrementDegrees;
+    }
+    void reset() {
+      deg = 0;
+      color = COLOR_WHITE;
+      msWhenOn = millis();
+    }
+    void display() {
+      if (millis() - lastDisplayTime < DISPLAY_INTERVAL) {
+        return;
+      }
+      int xEnd = lineLength * cos(deg * M_PI / 180.0);
+      int yEnd = lineLength * sin(deg * M_PI / 180.0);
+
+      oledWrapper.setDrawColor(color);
+      oledWrapper.drawLine(middleX, middleY, middleX + xEnd, middleY + yEnd);
+      deg += incrementDegrees;
+      if (deg >= 360) {
+        deg = 0;
+        if (color == COLOR_WHITE) {
+          color = COLOR_BLACK;
+        } else {
+          color = COLOR_WHITE;
+        }
+      }
+      lastDisplayTime = millis();
+    }
+    void dump() {
+      String s("Spinner: middleX: ");
+      s.concat(middleX);
+      s.concat(", middleY: ");
+      s.concat(middleY);
+      s.concat(", lineLength: ");
+      s.concat(lineLength);
+      s.concat(", ");
+      Utils::publish(s);
+    }
+};
+Spinner spinner(5);
+
+class Sensor {
+  private:
+    int     pin;
+    String  name;
+    int     nSamples;
+    double  total;
+    unsigned long lastPublish = 0;
+
+  public:
+    const int THRESHOLD = 15;
+    bool on = false;
+    bool publish = false;
+
+    bool      testing = false;
+    int       testValue = -1;
+    int       lastTestSpinnerMillis = millis();
+    const int TEST_SPINNER_DURATION_MS = 3000;
+
+    Sensor(int pin, String name) {
+      this->pin = pin;
+      this->name = name;
+      clear();
+      pinMode(pin, INPUT);
+    }    
+    void sample() {
+      if (pin >= A0 && pin <= A5) {
+          total += analogRead(pin);
+      } else {
+          total += digitalRead(pin);
+      }
+      nSamples++;
+    }  
+    void clear() {
+      nSamples = 0;
+      total = 0.0;
+    }
+    void publishData() {
+      if (publish && (millis() > lastPublish + 2000)) {
+        String s(Utils::msToString(millis()));
+        s.concat(" Sensor_value: ");
+        s.concat(getValue());
+        Utils::publish(s);
+        lastPublish = millis();
+      }
+    }
+    int getValue() {
+      if (testing) {
+        if (millis() > lastTestSpinnerMillis + TEST_SPINNER_DURATION_MS) {
+          if (testValue < THRESHOLD) {
+            testValue = THRESHOLD + 10;
+          } else {
+            testValue = THRESHOLD - 10;  
+          }
+          lastTestSpinnerMillis = millis();
+        }
+        return testValue;
+      }
+      return round(total / nSamples);
+    }
+    void display_on_oled() {
+      sample();
+      int value = getValue();
+      if ((value > THRESHOLD) != on) {
+        on = !on;
+        oledWrapper.clear();
+        if (on) {
+          spinner.reset();
+          spinner.display();
+        }
+      } else {
+        if (on) {
+          spinner.display();
+        }
+      }
+      publishData();
+      clear();
+    }
+};
+Sensor lightSensor1(A0, "Arduino light sensor");
+
 class App {
   private:
     String configs[5] = {
@@ -849,6 +994,7 @@ class App {
         }
       }
       displayElapsed();
+      // lightSensor1.display_on_oled();
     }
     void publishValuesAsString() {
       for (int i = 0; i < 8; i++) {
