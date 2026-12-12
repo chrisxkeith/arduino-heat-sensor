@@ -1051,7 +1051,7 @@ class App {
         }
     } cloudData;
     bool thresholdReached() {
-      return gridEyeSupport.getAverage() >= displayParams.threshold;
+      return gridEyeSupport.getMax() >= displayParams.threshold;
     }
     void stopDisplay() {
       oledWrapper.clear();
