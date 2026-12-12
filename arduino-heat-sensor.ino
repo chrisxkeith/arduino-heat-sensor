@@ -676,7 +676,11 @@ String Utils::toString(bool b) {
 #ifdef LOCAL_BUILD
 const int DATA_ROWS = 821; // get this value from the output of the python script
 String gridEyeRows[DATA_ROWS * 2] = {
+#if defined(__linux__)
 #include "/home/ck/Documents/github/arduino-heat-sensor/data.txt"
+#else
+#include "C:\Users\chris\Documents\github\arduino-heat-sensor\data.txt"
+#endif
 };
 #include <ctime>
 #include <iomanip>

@@ -1,11 +1,11 @@
 {
-  "additionalFiles": "../../..,../../..,../../..,../..",
+  "additionalFiles": "..\\..\\..,..\\..\\..,..\\..\\..,..\\..",
   "builtInToolsFolders": "",
   "compiler.optimization_flags": "",
   "customBuildProperties": "",
   "fqbn": "arduino:mbed_giga:giga:target_core=cm7,split=100_0,security=none",
-  "hardwareFolders": "/home/ck/.arduino15/packages",
-  "otherLibrariesFolders": "/home/ck/Arduino/libraries",
+  "hardwareFolders": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages",
+  "otherLibrariesFolders": "C:\\Users\\chris\\Documents\\Arduino\\libraries",
   "runtime.ide.version": "10607",
-  "sketchLocation": "/home/ck/Documents/github/arduino-heat-sensor"
+  "sketchLocation": "C:\\Users\\chris\\Documents\\github\\arduino-heat-sensor"
 }
