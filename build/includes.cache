@@ -2,17 +2,17 @@
   {
     "Sourcefile": null,
     "Include": "",
-    "Includepath": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.4.1\\cores\\arduino"
+    "Includepath": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.6.0\\cores\\arduino"
   },
   {
     "Sourcefile": null,
     "Include": "",
-    "Includepath": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.4.1\\variants\\GIGA"
+    "Includepath": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.6.0\\variants\\GIGA"
   },
   {
     "Sourcefile": "C:\\Users\\chris\\Documents\\github\\arduino-heat-sensor\\build\\sketch\\arduino-heat-sensor.ino.cpp",
     "Include": "Wire.h",
-    "Includepath": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.4.1\\libraries\\Wire"
+    "Includepath": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.6.0\\libraries\\Wire"
   },
   {
     "Sourcefile": "C:\\Users\\chris\\Documents\\github\\arduino-heat-sensor\\build\\sketch\\arduino-heat-sensor.ino.cpp",
@@ -22,7 +22,7 @@
   {
     "Sourcefile": "C:\\Users\\chris\\Documents\\github\\arduino-heat-sensor\\build\\sketch\\arduino-heat-sensor.ino.cpp",
     "Include": "Arduino_H7_Video.h",
-    "Includepath": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.4.1\\libraries\\Arduino_H7_Video\\src"
+    "Includepath": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.6.0\\libraries\\Arduino_H7_Video\\src"
   },
   {
     "Sourcefile": "C:\\Users\\chris\\Documents\\github\\arduino-heat-sensor\\build\\sketch\\arduino-heat-sensor.ino.cpp",
@@ -37,17 +37,17 @@
   {
     "Sourcefile": "C:\\Users\\chris\\Documents\\github\\arduino-heat-sensor\\build\\sketch\\arduino-heat-sensor.ino.cpp",
     "Include": "SPI.h",
-    "Includepath": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.4.1\\libraries\\SPI"
+    "Includepath": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.6.0\\libraries\\SPI"
   },
   {
     "Sourcefile": "C:\\Users\\chris\\Documents\\github\\arduino-heat-sensor\\build\\sketch\\arduino-heat-sensor.ino.cpp",
     "Include": "SDRAM.h",
-    "Includepath": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.4.1\\libraries\\Portenta_SDRAM\\src"
+    "Includepath": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.6.0\\libraries\\Portenta_SDRAM\\src"
   },
   {
     "Sourcefile": "C:\\Users\\chris\\Documents\\github\\arduino-heat-sensor\\build\\sketch\\arduino-heat-sensor.ino.cpp",
     "Include": "ea_malloc.h",
-    "Includepath": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.4.1\\libraries\\ea_malloc"
+    "Includepath": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.6.0\\libraries\\ea_malloc"
   },
   {
     "Sourcefile": "C:\\Users\\chris\\Documents\\github\\arduino-heat-sensor\\build\\sketch\\arduino-heat-sensor.ino.cpp",
@@ -60,7 +60,7 @@
     "Includepath": null
   },
   {
-    "Sourcefile": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.4.1\\libraries\\Wire\\Wire.cpp",
+    "Sourcefile": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.6.0\\libraries\\Wire\\Wire.cpp",
     "Include": "",
     "Includepath": null
   },
@@ -70,37 +70,37 @@
     "Includepath": null
   },
   {
-    "Sourcefile": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.4.1\\libraries\\Arduino_H7_Video\\src\\Arduino_H7_Video.cpp",
+    "Sourcefile": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.6.0\\libraries\\Arduino_H7_Video\\src\\Arduino_H7_Video.cpp",
     "Include": "",
     "Includepath": null
   },
   {
-    "Sourcefile": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.4.1\\libraries\\Arduino_H7_Video\\src\\H7DisplayShield.cpp",
+    "Sourcefile": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.6.0\\libraries\\Arduino_H7_Video\\src\\H7DisplayShield.cpp",
     "Include": "",
     "Includepath": null
   },
   {
-    "Sourcefile": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.4.1\\libraries\\Arduino_H7_Video\\src\\anx7625.cpp",
+    "Sourcefile": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.6.0\\libraries\\Arduino_H7_Video\\src\\anx7625.cpp",
     "Include": "",
     "Includepath": null
   },
   {
-    "Sourcefile": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.4.1\\libraries\\Arduino_H7_Video\\src\\dsi.cpp",
+    "Sourcefile": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.6.0\\libraries\\Arduino_H7_Video\\src\\dsi.cpp",
     "Include": "",
     "Includepath": null
   },
   {
-    "Sourcefile": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.4.1\\libraries\\Arduino_H7_Video\\src\\edid.c",
+    "Sourcefile": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.6.0\\libraries\\Arduino_H7_Video\\src\\edid.c",
     "Include": "",
     "Includepath": null
   },
   {
-    "Sourcefile": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.4.1\\libraries\\Arduino_H7_Video\\src\\st7701.cpp",
+    "Sourcefile": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.6.0\\libraries\\Arduino_H7_Video\\src\\st7701.cpp",
     "Include": "",
     "Includepath": null
   },
   {
-    "Sourcefile": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.4.1\\libraries\\Arduino_H7_Video\\src\\video_modes.c",
+    "Sourcefile": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.6.0\\libraries\\Arduino_H7_Video\\src\\video_modes.c",
     "Include": "",
     "Includepath": null
   },
@@ -145,22 +145,22 @@
     "Includepath": null
   },
   {
-    "Sourcefile": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.4.1\\libraries\\SPI\\SPI.cpp",
+    "Sourcefile": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.6.0\\libraries\\SPI\\SPI.cpp",
     "Include": "",
     "Includepath": null
   },
   {
-    "Sourcefile": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.4.1\\libraries\\Portenta_SDRAM\\src\\SDRAM.cpp",
+    "Sourcefile": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.6.0\\libraries\\Portenta_SDRAM\\src\\SDRAM.cpp",
     "Include": "",
     "Includepath": null
   },
   {
-    "Sourcefile": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.4.1\\libraries\\Portenta_SDRAM\\src\\ram_internal.c",
+    "Sourcefile": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.6.0\\libraries\\Portenta_SDRAM\\src\\ram_internal.c",
     "Include": "",
     "Includepath": null
   },
   {
-    "Sourcefile": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.4.1\\libraries\\ea_malloc\\malloc_freelist.c",
+    "Sourcefile": "C:\\Users\\chris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\mbed_giga\\4.6.0\\libraries\\ea_malloc\\malloc_freelist.c",
     "Include": "",
     "Includepath": null
   },

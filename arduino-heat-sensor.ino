@@ -1124,3 +1124,11 @@ void onElapsedTimeChange() {}
 void onGridAsStringChange() {}
 void onMaxTemperatureChange() {}
 void onStoveOnTooLongChange() {}
+
+/*
+  Since AvgTemperature is READ_WRITE variable, onAvgTemperatureChange() is
+  executed every time a new value is received from IoT Cloud.
+*/
+void onAvgTemperatureChange()  {
+  // Add your code here to act upon AvgTemperature change
+}
